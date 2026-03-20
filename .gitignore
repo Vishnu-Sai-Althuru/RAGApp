@@ -1,0 +1,13 @@
+# PDF files (too large for GitHub)
+data/*.pdf
+
+# Vector DB files (auto-generated, don't need version control)
+db/
+chroma_db/
+
+# System files
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+.env
